@@ -1,0 +1,23 @@
+{
+  "Version": "1.0.0",
+  "UUID": "com.ulanzi.icon.NVIDIABroadcast",
+  "Author": "Jean Almeida",
+  "Name": "NVIDIA Broadcast Icon Pack",
+  "Description": "23 icons for Ulanzi Studio: NVIDIA Broadcast icons: recording and broadcast toggle states, ready to drop onto any key.",
+  "Descriptions": {
+    "en": "23 icons for Ulanzi Studio: NVIDIA Broadcast icons: recording and broadcast toggle states, ready to drop onto any key.",
+    "pt": "23 ícones para o Ulanzi Studio: ícones do NVIDIA Broadcast: estados de alternância de gravação e transmissão, prontos a usar em qualquer tecla.",
+    "es": "23 iconos para Ulanzi Studio: iconos de NVIDIA Broadcast: estados de alternancia de grabación y transmisión, listos para cualquier tecla.",
+    "de": "23 Icons für Ulanzi Studio: NVIDIA-Broadcast-Icons: Umschaltzustände für Aufnahme und Broadcast, bereit für jede Taste.",
+    "fr": "23 icônes pour Ulanzi Studio : icônes NVIDIA Broadcast : états de bascule pour l'enregistrement et la diffusion, prêtes pour n'importe quelle touche.",
+    "it": "23 icone per Ulanzi Studio: icone di NVIDIA Broadcast: stati di attivazione per registrazione e trasmissione, pronte per qualsiasi tasto.",
+    "ru": "23 иконок для Ulanzi Studio: иконки NVIDIA Broadcast: состояния переключения записи и трансляции, готовые для любой клавиши.",
+    "ja": "Ulanzi Studio 用の23個のアイコン。録画・配信の切替状態を示すNVIDIA Broadcastアイコンを収録し、どのキーにもすぐに使えます。",
+    "ko": "Ulanzi Studio를 위한 23개의 아이콘: 녹화 및 방송 토글 상태를 위한 NVIDIA Broadcast 아이콘을(를) 담아 모든 키에 바로 사용할 수 있습니다.",
+    "zh": "23个图标，适用于 Ulanzi Studio：NVIDIA Broadcast 图标：录制与广播切换状态，可直接用于任意按键。"
+  },
+  "Category": "Streaming",
+  "IconCount": 23,
+  "Format": "png",
+  "Animated": false
+}
